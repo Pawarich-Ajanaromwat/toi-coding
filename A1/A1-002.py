@@ -1,0 +1,12 @@
+money = int(input())
+money_10 = money // 10
+money -= money_10 * 10
+money_5 = money // 5
+money -= money_5 * 5
+money_2 = money // 2
+money -= money_2 * 2
+money_1 = money % 2
+print(f"10 = {money_10}")
+print(f"5 = {money_5}")
+print(f"2 = {money_2}")
+print(f"1 = {money_1}")
